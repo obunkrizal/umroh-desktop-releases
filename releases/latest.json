@@ -1,9 +1,12 @@
-﻿{
-    "version":  "1.2.2",
-    "notes":  "- Test patch update v1.2.2\n- Uji coba pembaruan ringan Umroh Desktop",
-    "pub_date":  "2026-12-04T12:20:03Z",
-    "patch_url":  "https://raw.githubusercontent.com/obunkrizal/umroh-desktop-releases/main/releases/patch-v1.2.2.zip",
+{
+    "version":  "1.2.3",
+    "notes":  "- Perbaikan sistem cetak browser \u0026 anti double-tab\n- Optimasi performa navigasi desktop",
+    "pub_date":  "2026-12-04T16:02:27Z",
+    "patch_url":  "https://raw.githubusercontent.com/obunkrizal/umroh-desktop-releases/main/releases/patch-v1.2.3.zip",
     "platforms":  {
-
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM2VqU1hKaVVCaEVTa29CYXNJTkc1OU1NWkl6M3hFZTVBWVZlcm8zR04xZnI0S3BwOGRFSCtGS1F2VlFlRDBaU2hpTHBSQnZLaXNocVRuN0hZaGZLYUk3NWRZdGlUMUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAwMDU3CWZpbGU6VW1yb2ggRGVza3RvcF8xLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjMKYVhBNGVhQzFrNGZsTnFwNFdiTDJZa1NtWFkxeDJoQy8xQjUzME1YMzhWWjVPSFcxRUlxOHQvVmg3OFgzeC9kcFVURGxLRHBibnVqVFZmVkxMSHd0QWc9PQo=",
+                                             "url":  "https://raw.githubusercontent.com/obunkrizal/umroh-desktop-releases/main/releases/Umroh%20Desktop_1.2.3_x64-setup.exe"
+                                         }
                   }
 }
