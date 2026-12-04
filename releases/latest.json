@@ -1,0 +1,9 @@
+﻿{
+    "version":  "1.2.2",
+    "notes":  "- Test patch update v1.2.2\n- Uji coba pembaruan ringan Umroh Desktop",
+    "pub_date":  "2026-12-04T12:20:03Z",
+    "patch_url":  "https://raw.githubusercontent.com/obunkrizal/umroh-desktop-releases/main/releases/patch-v1.2.2.zip",
+    "platforms":  {
+
+                  }
+}
